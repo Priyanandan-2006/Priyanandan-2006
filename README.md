@@ -16,7 +16,7 @@
 ## 🛠️ Languages & Tools
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python,c,js,react,nodejs,mysql,git,github,vscode,linux,tensorflow,pytorch" />
+  <img src="https://skillicons.dev/icons?i=python,c,js,react,mysql,git,github,vscode,linux," />
 </p>
 
 ## 📊 Most Used Languages
