@@ -8,7 +8,6 @@
 - 🎓 B.Tech AI & Data Science Student
 - 🌱 Currently learning Machine Learning, Deep Learning, and React
 - 💻 Working on AI-based projects and software development
-- 🤖 Interested in Artificial Intelligence and Computer Vision
 - 🚀 Always exploring new technologies
 - 📫 Reach me through my Gmail(priyanandan.gnpv@gmail.com)
 
