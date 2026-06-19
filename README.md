@@ -10,7 +10,7 @@
 - 💻 Working on AI-based projects and software development
 - 🤖 Interested in Artificial Intelligence and Computer Vision
 - 🚀 Always exploring new technologies
-- 📫 Reach me through GitHub
+- 📫 Reach me through my Gmail(priyanandan.gnpv@gmail.com)
 
 
 ## 🛠️ Languages & Tools
@@ -25,4 +25,3 @@
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Priyanandan-2006&layout=compact&theme=tokyonight" alt="Most Used Languages" />
 </p>
 
-🚀 Based on my GitHub projects, Python is currently my primary programming language, followed by C++, C, and JavaScript. My repositories mainly focus on AI, Machine Learning, Data Science, and software development.
