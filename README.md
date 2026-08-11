@@ -3,7 +3,7 @@
 
 ### AI & Data Science Student | Python Developer | AI Enthusiast
 
-## 🚀 About Me
+## About Me
 
 - 🎓 B.Tech AI & Data Science Student
 - 🌱 Currently learning Machine Learning, Deep Learning, and React
